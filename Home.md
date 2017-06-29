@@ -1,1 +1,1 @@
-Welcome to the online-badges wiki!
+Welcome to our tutorial wiki ;) 
